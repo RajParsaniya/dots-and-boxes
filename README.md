@@ -17,14 +17,16 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 
 ## Tech Stack
 
-- React
-- TypeScript
-- Vite
-- Chakra UI
+- React 18
+- React DOM 18
+- TypeScript 5
+- Vite 6
+- Chakra UI 2
 - Emotion
 - Framer Motion
-- Lodash
-- ESLint
+- Lodash 4
+- ESLint 10
+- CSS
 
 ## Folder / Project Structure
 
