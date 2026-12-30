@@ -78,19 +78,23 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 
 ## Prerequisites
 
-| Tool | Version |
-| --- | --- |
-| Node.js | 20 |
-| npm | Not specified by the project |
+- Node.js 20
+- npm
 
 ## Local Installation & Setup
+
+Run these commands from the repository root:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-The development server command is provided by Vite. No environment variables or additional setup are required.
+Vite starts the local development server and prints the local address in the terminal.
+
+## Environment Variables
+
+No environment variables are required or referenced by this project.
 
 ## Available Scripts / Usage
 
