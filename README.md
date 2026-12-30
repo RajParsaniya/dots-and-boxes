@@ -78,32 +78,38 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 
 ## Prerequisites
 
-| Tool | Version |
-| --- | --- |
-| Node.js | 20 |
-| npm | Not specified by the project |
+- Node.js 20
+- npm
 
 ## Local Installation & Setup
+
+Run these commands from the repository root:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-The development server command is provided by Vite. No environment variables or additional setup are required.
+Vite starts the local development server and prints the local address in the terminal.
+
+## Environment Variables
+
+No environment variables are required or referenced by this project.
 
 ## Available Scripts / Usage
 
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Starts the Vite development server. |
-| `npm run build` | Runs the TypeScript compiler and creates the production build in `dist`. |
-| `npm run lint` | Runs the repository's configured ESLint command with zero warnings allowed. |
-| `npm run preview` | Starts the Vite preview server for the production build. |
+| `npm run build` | Runs strict TypeScript compilation and creates the production build in `dist`. |
+| `npm run lint` | Runs ESLint across TypeScript and TypeScript React files. |
+| `npm run preview` | Previews the production build locally. |
+
+The GitHub Actions deployment workflow runs `npm ci` followed by `npm run build`.
 
 ## Deployment
 
-Pushes to the `main` branch trigger `.github/workflows/deploy.yml`. The workflow uses Node.js 20, installs dependencies with `npm ci`, runs `npm run build`, and deploys the generated `dist` directory to GitHub Pages.
+The repository uses a GitHub Actions workflow that deploys the Vite build output to GitHub Pages. A deployment runs on pushes to `main` and can also be started manually from the Actions tab.
 
 ## Production URL
 
