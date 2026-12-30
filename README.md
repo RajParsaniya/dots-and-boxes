@@ -105,7 +105,7 @@ The GitHub Actions deployment workflow runs `npm ci` followed by `npm run build`
 
 ## Deployment
 
-Pushes to the `main` branch trigger `.github/workflows/deploy.yml`. The workflow uses Node.js 20, installs dependencies with `npm ci`, runs `npm run build`, and deploys the generated `dist` directory to GitHub Pages.
+The `.github/workflows/deploy.yml` GitHub Actions workflow deploys the Vite build output to GitHub Pages. Deployments run on pushes to `main` and can also be started manually from the Actions tab. The workflow uses Node.js 20, installs dependencies with `npm ci`, runs `npm run build`, and deploys the generated `dist` directory.
 
 ## Production URL
 
