@@ -96,6 +96,7 @@ The development server command is provided by Vite. No environment variables or 
 
 | Command | Description |
 | --- | --- |
+| `npm ci` followed by `npm run build` | Installs dependencies from `package-lock.json` and creates the production build, matching the GitHub Actions deployment workflow. |
 | `npm run dev` | Starts the Vite development server. |
 | `npm run build` | Runs the TypeScript compiler and creates the production build in `dist`. |
 | `npm run lint` | Runs the repository's configured ESLint command with zero warnings allowed. |
