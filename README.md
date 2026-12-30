@@ -22,8 +22,8 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 - TypeScript 5
 - Vite 6
 - Chakra UI 2
-- Emotion 11
-- Framer Motion 11
+- Emotion
+- Framer Motion
 - Lodash 4
 - ESLint 10
 - CSS
