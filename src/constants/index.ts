@@ -1,5 +1,5 @@
 export const TITLE_TEXT: string = "Dots & Boxes";
-export const FOOTER_TEXT: string = "Design By Raj Parsaniya";
+export const FOOTER_TEXT: string = "Designed By Raj Parsaniya";
 
 export const ALL_TIME_BEST_SCORE_LABEL: string = "All Time Best";
 
@@ -13,4 +13,4 @@ export const TIE_TOAST: string = "Game is a Tie";
 
 export const LOCAL_STORAGE_KEY: string = "dots-and-boxes";
 
-export const GITHUB_URL: string = "https://github.com/RajParsaniya";
+export const GITHUB_URL: string = "http://rajparsaniya.github.io";
