@@ -28,7 +28,7 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -36,7 +36,7 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 │   └── workflows/
 │       └── deploy.yml
 ├── public/
-│   └── icon.svg
+│   └── *.svg
 ├── src/
 │   ├── components/
 │   │   ├── App.tsx
@@ -52,22 +52,43 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 │   │   ├── EPlayer.ts
 │   │   └── index.ts
 │   ├── hooks/
+│   │   ├── index.ts
 │   │   ├── useApp.ts
 │   │   ├── useCore.ts
 │   │   ├── useDefaultValues.ts
 │   │   ├── useGame.ts
 │   │   ├── useLocalStorage.ts
 │   │   ├── useToast.ts
-│   │   ├── useToastValue.ts
-│   │   └── index.ts
+│   │   └── useToastValue.ts
 │   ├── interfaces/
+│   │   ├── IBox.ts
+│   │   ├── IBoxValue.ts
+│   │   ├── IDot.ts
+│   │   ├── ILocalStorage.ts
+│   │   ├── IMove.ts
+│   │   ├── IPath.ts
+│   │   └── index.ts
 │   ├── static/
+│   │   └── index.ts
 │   ├── theme/
+│   │   ├── button.ts
+│   │   ├── color.ts
+│   │   ├── index.ts
+│   │   ├── link.ts
+│   │   └── text.ts
 │   ├── type/
+│   │   └── index.ts
 │   ├── utils/
+│   │   ├── ArrayUtils.ts
+│   │   ├── index.ts
+│   │   ├── JsonUtils.ts
+│   │   └── StringUtils.ts
 │   └── index.tsx
 ├── .eslintrc.cjs
+├── .gitignore
 ├── .prettierrc
+├── LICENSE
+├── README.md
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -81,7 +102,7 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 - Node.js 20
 - npm
 
-## Local Installation & Setup
+## Local Installation
 
 Run these commands from the repository root:
 
@@ -96,7 +117,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Description |
 | --- | --- |
