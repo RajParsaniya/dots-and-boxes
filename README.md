@@ -28,7 +28,7 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 - ESLint 10
 - CSS
 
-## Folder / Project Structure
+## Project Structure
 
 ```text
 .
@@ -102,7 +102,7 @@ Dots & Boxes is a browser-based implementation of the classic turn-based board g
 - Node.js 20
 - npm
 
-## Local Installation & Setup
+## Local Installation
 
 Run these commands from the repository root:
 
@@ -117,7 +117,7 @@ Vite starts the local development server and prints the local address in the ter
 
 No environment variables are required or referenced by this project.
 
-## Available Scripts / Usage
+## Available Scripts
 
 | Command | Description |
 | --- | --- |
